@@ -1,3 +1,5 @@
+![GSP542 – Secure Agent Egress with Agent Gateway and Model Armor](assets/gsp542.png)
+
 # Secure Agent Egress with Agent Gateway and Model Armor
 
 **GSP542 · Google Cloud Challenge Lab** | [Setup](#task-1--prepare-cloud-shell) · [Terraform](#tasks-24--configure-terraform) · [Deployment](#task-5--deploy-and-test) · [Troubleshooting](#troubleshooting)
